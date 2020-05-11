@@ -1,0 +1,1 @@
+Toda la info historica desde la escritura cuneiforme hasta la nube.
