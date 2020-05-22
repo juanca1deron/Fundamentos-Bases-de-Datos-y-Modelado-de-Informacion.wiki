@@ -1,1 +1,1 @@
-Toda la info historica desde la escritura cuneiforme hasta la nube.
+La información nos rodea y ha estado con nosotros desde el inicio de los tiempos. 
