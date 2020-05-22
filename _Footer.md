@@ -1,6 +1,4 @@
 ## ¿Necesitas Ayuda?
 No dudes en preguntarnos! 🙃😄 
-
-**Twitter**
-* @JJoseC21
-* @Sacn99
+* [@juanca1deron](twitter.com/juanca1deron)
+* [@Sacn99](twitter.com/sacn99)
