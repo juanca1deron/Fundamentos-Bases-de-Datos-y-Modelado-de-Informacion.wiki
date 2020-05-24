@@ -1,4 +1,4 @@
-[Home](https://github.com/JuanC721/Fundamentos-Bases-de-Datos-y-Modelado-de-Informaci-n/wiki)
+[Home](https://github.com/juanca1deron/Fundamentos-Bases-de-Datos-y-Modelado-de-Informaci-n/wiki)
 * [Diseño Global De Una Base De Datos](https://github.com/juanca1deron/Fundamentos-Bases-de-Datos-y-Modelado-de-Informacion/wiki/Dise%C3%B1o-Global-De-Una-Base-De-Datos)
 
 **Empezando con Bases de datos**
