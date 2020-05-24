@@ -4,7 +4,7 @@ Mediante un proceso de diseño de bases de datos, se define qué información es
 
 Por lo tanto, el diseño de una base de datos es el proceso en el que se define la estructura de los datos que debe tener la base de datos de un sistema de información determinado y cómo se deben almacenar y gestionar estos datos para permitir una explotación eficiente de los mismos por los sistemas de información.
 
-![Esquema](http://reader.digitalbooks.pro/content/preview/books/35089/book/OEBPS/Images/IMG001.jpg)
+![Esquema](http://reader.digitalbooks.pro/content/preview/books/35089/book/OEBPS/Images/IMG001.jpg =504x378)
 
 
 
