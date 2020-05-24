@@ -1,6 +1,6 @@
 [Home](https://github.com/juanca1deron/Fundamentos-Bases-de-Datos-y-Modelado-de-Informacion/wiki)
 
-## Introducion
+**Introducion**
 
 * [Diseño Global De Una Base De Datos](https://github.com/juanca1deron/Fundamentos-Bases-de-Datos-y-Modelado-de-Informacion/wiki/Dise%C3%B1o-Global-De-Una-Base-De-Datos)
 
