@@ -1,7 +1,5 @@
 [Home](https://github.com/juanca1deron/Fundamentos-Bases-de-Datos-y-Modelado-de-Informacion/wiki)
 
-**Introducción a las DB**
-
 **Empezando con Bases de datos**
 
 * [Introducción a las RDB](https://github.com/juanca1deron/Fundamentos-Bases-de-Datos-y-Modelado-de-Informacion/wiki/Introducci%C3%B3n-a-las-Bases-de-Datos-Relacionales---RDB)
