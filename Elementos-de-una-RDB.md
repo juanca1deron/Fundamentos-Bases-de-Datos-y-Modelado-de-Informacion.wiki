@@ -12,5 +12,16 @@ Por motivos de legibilidad, los atributos suelen no aparecer representados en el
 
 Describe cierta dependencia entre entidades o permite la asociación de las mismas.
 
-* Normalización
+* Roles
 
+Función que hace en la relación
+
+* Participación de una entidad en la relación
+
+El rol de una entidad en una relación es la que desempeña la función con la cual se nombra a esa relación
+
+* Cardinalidad de una entidad en la relación
+
+1. "0" si cada instancia de la entidad no está obligada a participar en la relación.
+1. "1" si toda instancia de la entidad está obligada a participar en la relación y, además, solamente participa una vez.
+1. "N" , "M", ó "*" si cada instancia de la entidad no está obligada a participar en la relación y puede hacerlo cualquier número de veces.
