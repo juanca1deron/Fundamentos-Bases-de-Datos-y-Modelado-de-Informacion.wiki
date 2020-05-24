@@ -1,5 +1,5 @@
 [Home](https://github.com/JuanC721/Fundamentos-Bases-de-Datos-y-Modelado-de-Informaci-n/wiki)
-* [Historia de la Persistencia de Datos](https://github.com/JuanC721/Fundamentos-Bases-de-Datos-y-Modelado-de-Informaci-n/wiki/Historia-de-la-Persistencia-de-Datos)
+* [Diseño Global De Una Base De Datos](https://github.com/JuanC721/Fundamentos-Bases-de-Datos-y-Modelado-de-Informaci-n/wiki/Historia-de-la-Persistencia-de-Datos)
 
 **Empezando con Bases de datos**
 
