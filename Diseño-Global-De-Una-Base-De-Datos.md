@@ -6,6 +6,8 @@ Por lo tanto, el diseño de una base de datos es el proceso en el que se define 
 
 ![Esquema](http://reader.digitalbooks.pro/content/preview/books/35089/book/OEBPS/Images/IMG001.jpg)
 
+
+
 En primer lugar, la recogida y análisis de requisitos. Esta etapa debe permitir obtener los requisitos y las restricciones de los datos del problema. Para obtener esta información, será necesario mantener conversaciones con los diferentes usuarios de la futura base de datos y de las aplicaciones que estén relacionadas con esta. Solo si se cruzan los requisitos de los diferentes perfiles de usuarios será posible establecer un marco completo de requisitos y restricciones de los datos relacionados con la futura base de datos.
 
 A continuación, se inicia el diseño conceptual. En esta etapa se analizan los requisitos obtenidos en la etapa anterior para identificar la información necesaria para el sistema de información. Una vez detectada, se plasma en un esquema conceptual. El esquema conceptual es una especificación gráfica de los datos necesarios para un sistema de información y las restricciones asociadas a dichos datos.
